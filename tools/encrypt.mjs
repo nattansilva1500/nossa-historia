@@ -21,7 +21,7 @@ const OUTPUT = path.join(ROOT, 'js', 'data.enc.js');
 
 // Precisam ser compatíveis com js/vault.js
 const ITERATIONS = 600_000;
-const MIN_KEY_LENGTH = 12;
+const MIN_KEY_LENGTH = 8;
 const normalizeKey = (key) => String(key).trim().normalize('NFC');
 
 const toBase64 = (bytes) => Buffer.from(bytes).toString('base64');
