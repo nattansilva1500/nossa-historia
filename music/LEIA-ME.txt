@@ -1,0 +1,15 @@
+Coloque aqui os arquivos de música (.mp3, .ogg, .m4a).
+Exemplo: a-thousand-years.mp3
+
+A playlist é configurada em:
+  js/components/music-player.js  →  constante PLAYLIST no topo do arquivo.
+
+Cada faixa tem três campos:
+  title   — nome exibido no player
+  artist  — artista exibido no player
+  src     — caminho relativo ao index.html (ex.: "music/nome.mp3")
+            ou URL direta de outro servidor.
+
+Atenção: arquivos de música NÃO devem ir para o repositório Git
+(são grandes demais e podem ter direitos autorais).
+Adicione "music/*.mp3" ao .gitignore se necessário.

@@ -3,6 +3,12 @@
 private/*
 !private/memories.example.json
 
+# Músicas: podem ter direitos autorais e são grandes demais para o git
+music/*.m4a
+music/*.ogg
+music/*.flac
+music/*.wav
+
 .DS_Store
 Thumbs.db
 desktop.ini

@@ -61,6 +61,7 @@
     gateInput.value = '';
     page.hidden = false;
     mount(data);
+    document.dispatchEvent(new CustomEvent('scrapbook:unlocked'));
     gate.classList.add('is-leaving');
     gate.addEventListener('transitionend', () => gate.remove(), { once: true });
     setTimeout(() => gate.remove(), 800); // garantia caso a transição não dispare
